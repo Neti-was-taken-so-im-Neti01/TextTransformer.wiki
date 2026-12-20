@@ -7,12 +7,12 @@ Każde problemy zostały pogrupowane i opisane, a także do każdego dopasowane 
 
 ### Spotkania
 
-**Problem:** Wtorkowe spotkania scrum'owe bywało zbyt problematyczne dla części zespołu w porównaniu do faktycznego wkładu w rozwój projektu, jakie ono wnosiło.
+**Problem:** Wtorkowe spotkania scrum'owe bywało zbyt problematyczne dla części zespołu w porównaniu do faktycznego wkładu w rozwój projektu, jakie ono wnosiło.<br>
 **Działanie:** Wtorkowe spotkania zostają odwołane - pozostaje wyłącznie niedzielne
 
 ### Commity
 
-**Problem:** Niejednolite komentarze commitów nie tylko wprowadzają nieład w repozytorium co sprawiają, że niektórzy członkowie zespołu nie wiedzą co mają wpisać.
+**Problem:** Niejednolite komentarze commitów nie tylko wprowadzają nieład w repozytorium co sprawiają, że niektórzy członkowie zespołu nie wiedzą co mają wpisać.<br>
 **Działanie:** Ujednolicenie zasad sporządzania komentarzy commitów i umieszczenie tych zasad w dostępne dla zespołu miejsce.
 
 **Problem:** Niedeskryptywne tytuły i komentarze commitów sprawiają, że nie da się czasem łatwo określić co zostało zmienione.<br>
